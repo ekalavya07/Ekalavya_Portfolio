@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reddy Ekalavya Mahendra — AI/ML Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-mode">
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <div class="preloader-ring"></div>
+      <div class="preloader-ring"></div>
+      <span class="preloader-text">Loading<span class="dots">...</span></span>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>REM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#achievements" class="nav-link">Wins</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-glow glow-3"></div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal-up">Hello, World! 👋</p>
+      <h1 class="hero-name reveal-up">
+        <span>Reddy Ekalavya</span><br/>
+        <span class="accent-name">Mahendra</span>
+      </h1>
+      <div class="hero-role reveal-up">
+        <span class="role-prefix">I'm an </span>
+        <span class="typed-text" id="typed-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-summary reveal-up">
+        AI/ML student crafting intelligent systems that solve real-world problems.<br/>
+        Turning data into decisions, one model at a time.
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">ML Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">94%</span>
+          <span class="stat-label">Model Accuracy</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 01. about</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-card-img">
+            <div class="avatar-placeholder">
+                <img src="images/profile.jpg" class="profile-img">
+            </div>
+            <div class="about-badge badge-1">
+              <span>🎓 B.Tech AI/ML</span>
+            </div>
+            <div class="about-badge badge-2">
+              <span>🤖 ML Engineer</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <h3>AI/ML Undergraduate &amp; Aspiring Software Developer</h3>
+          <p>
+            I'm <strong>Reddy Ekalavya Mahendra</strong>, a passionate AI/ML undergraduate with a deep love for building intelligent systems. My expertise spans Python, Machine Learning, and Computer Vision — turning complex data into meaningful solutions.
+          </p>
+          <p>
+            I've developed real-world projects from facial recognition systems to fraud detection models, always pushing the boundaries of what AI can achieve. Beyond code, I thrive in team environments and hackathons.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">Data Analysis</span>
+            <span class="tag">Problem Solver</span>
+          </div>
+          <div class="about-links">
+            <a href="mailto:mahiekalavya@gmail.com" class="about-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              mahiekalavya@gmail.com
+            </a>
+            <a href="https://github.com/" target="_blank" class="about-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 02. skills</span>
+        <h2 class="section-title">Tech Arsenal</h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-bars reveal-left">
+          <h3 class="skills-cat">Core Proficiencies</h3>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Python</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Machine Learning</span><span>82%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Computer Vision / CNN</span><span>78%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Data Analysis (Pandas/NumPy)</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>HTML / CSS / JavaScript</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-meta"><span>Git &amp; Version Control</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+        </div>
+        <div class="skills-chips reveal-right">
+          <h3 class="skills-cat">Technologies</h3>
+          <div class="skill-chips-grid">
+            <div class="skill-chip" data-icon="🐍"><span>Python</span></div>
+            <div class="skill-chip" data-icon="👁️"><span>OpenCV</span></div>
+            <div class="skill-chip" data-icon="🧠"><span>TensorFlow</span></div>
+            <div class="skill-chip" data-icon="🌲"><span>Scikit-learn</span></div>
+            <div class="skill-chip" data-icon="📊"><span>Pandas</span></div>
+            <div class="skill-chip" data-icon="🔢"><span>NumPy</span></div>
+            <div class="skill-chip" data-icon="🌐"><span>HTML/CSS/JS</span></div>
+            <div class="skill-chip" data-icon="🔧"><span>Git</span></div>
+            <div class="skill-chip" data-icon="💻"><span>VS Code</span></div>
+            <div class="skill-chip" data-icon="☁️"><span>Google Colab</span></div>
+            <div class="skill-chip" data-icon="🏗️"><span>VGG16</span></div>
+            <div class="skill-chip" data-icon="🎯"><span>Random Forest</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 03. projects</span>
+        <h2 class="section-title">Featured Work</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up" data-delay="0">
+          <div class="project-card-glow"></div>
+          <div class="project-number">01</div>
+          <div class="project-icon">👁️</div>
+          <h3 class="project-title">Age &amp; Gender Detection</h3>
+          <p class="project-desc">
+            Real-time facial analysis system that detects age and gender using deep learning. Built with MTCNN for face detection and VGG16 CNN architecture for classification with live video processing capabilities.
+          </p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>OpenCV</span>
+            <span>MTCNN</span>
+            <span>VGG16</span>
+            <span>CNN</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" class="project-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="project-btn project-btn-demo">Live Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-delay="150">
+          <div class="project-card-glow"></div>
+          <div class="project-number">02</div>
+          <div class="project-icon">⚡</div>
+          <h3 class="project-title">Electricity Theft Detection</h3>
+          <p class="project-desc">
+            ML-powered fraud detection system achieving <strong>94% accuracy</strong> in identifying electricity theft. Uses Random Forest classification on consumption data patterns to flag anomalies in real-time.
+          </p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Scikit-learn</span>
+            <span>Random Forest</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" class="project-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="project-btn project-btn-demo">Live Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 04. certifications</span>
+        <h2 class="section-title">Credentials</h2>
+      </div>
+      <div class="certs-timeline">
+
+        <div class="cert-item reveal-up" data-delay="0">
+          <div class="cert-dot"></div>
+          <div class="cert-card">
+            <div class="cert-icon">🖥️</div>
+            <div class="cert-info">
+              <h3>Frontend Development with JavaScript</h3>
+              <p>TASK Certification — Comprehensive frontend development covering modern JavaScript, DOM manipulation, and responsive UI design.</p>
+              <span class="cert-badge">Frontend Dev</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-item reveal-up" data-delay="100">
+          <div class="cert-dot"></div>
+          <div class="cert-card">
+            <div class="cert-icon">🎓</div>
+            <div class="cert-info">
+              <h3>NPTEL Soft Skills Certification</h3>
+              <p>National Programme on Technology Enhanced Learning — Professional soft skills, communication, and workplace effectiveness training.</p>
+              <span class="cert-badge">NPTEL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-item reveal-up" data-delay="200">
+          <div class="cert-dot"></div>
+          <div class="cert-card">
+            <div class="cert-icon">🔐</div>
+            <div class="cert-info">
+              <h3>Ethical Hacking Workshop</h3>
+              <p>Hands-on cybersecurity workshop covering penetration testing, vulnerability assessment, and ethical hacking methodologies.</p>
+              <span class="cert-badge">Cybersecurity</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 05. achievements</span>
+        <h2 class="section-title">Milestones</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal-up" data-delay="0">
+          <div class="ach-icon">🏆</div>
+          <h3>Hackathon Participant</h3>
+          <p>Competed in multiple hackathons, developing innovative solutions under pressure and collaborating with cross-functional teams.</p>
+        </div>
+        <div class="achievement-card reveal-up" data-delay="100">
+          <div class="ach-icon">🏅</div>
+          <h3>Sports Excellence</h3>
+          <p>Active participation in sports events, demonstrating discipline, teamwork, and competitive spirit beyond academics.</p>
+        </div>
+        <div class="achievement-card reveal-up" data-delay="200">
+          <div class="ach-icon">🤝</div>
+          <h3>Team Collaborator</h3>
+          <p>Proven ability to work effectively in diverse teams, leading initiatives and contributing to successful project outcomes.</p>
+        </div>
+        <div class="achievement-card reveal-up" data-delay="300">
+          <div class="ach-icon">🎯</div>
+          <h3>94% ML Accuracy</h3>
+          <p>Achieved industry-grade 94% accuracy on Electricity Theft Detection model using advanced ensemble machine learning techniques.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">// 06. contact</span>
+        <h2 class="section-title">Let's Build Together</h2>
+        <p class="section-sub">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal-left">
+          <h3>Get In Touch</h3>
+          <div class="contact-items">
+            <a href="mailto:mahiekalavya@gmail.com" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">mahiekalavya@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+91 9440950981" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 9440950981</span>
+              </div>
+            </a>
+            <a href="https://github.com/" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">https://github.com/ekalavya07</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/reddyekalavya</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <input type="text" id="fname" placeholder=" " required />
+              <label for="fname">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="femail" placeholder=" " required />
+              <label for="femail">Email Address</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="fsubject" placeholder=" " required />
+              <label for="fsubject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea id="fmsg" rows="5" placeholder=" " required></textarea>
+              <label for="fmsg">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div id="form-status" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <p>Crafted with <span class="heart">❤️</span> by <strong>Reddy Ekalavya Mahendra</strong></p>
+      <p class="footer-sub">© 2025 All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
